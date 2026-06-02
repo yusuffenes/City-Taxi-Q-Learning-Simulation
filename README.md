@@ -12,7 +12,11 @@
 <video controls width="840" src="./ornek_video.mp4">
   Your browser does not support the video tag.
 </video>
-<p><em>Play the demo video: <strong>ornek_video.mp4</strong></em></p>
+</div>
+
+<!-- Direct play link for GitHub: clicking this opens the video file viewer/player -->
+[Play demo video (opens video file)](./ornek_video.mp4)
+
 </div>
 
 
