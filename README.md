@@ -7,6 +7,15 @@
 
 # 🚕 ROS 2 Otonom Taksi Q-Learning Simülasyonu
 
+<!-- Local example video: place `ornek_video.mp4` at the repository root next to this README -->
+<div align="center">
+<video controls width="840" src="./ornek_video.mp4">
+  Your browser does not support the video tag.
+</video>
+<p><em>Play the demo video: <strong>ornek_video.mp4</strong></em></p>
+</div>
+
+
 Bu proje, **Pekiştirmeli Öğrenme (Reinforcement Learning - RL)** yöntemlerinden **Q-Learning** algoritmasını kullanarak karmaşık bir şehir ortamında otonom taksi navigasyonu problemini çözen bir ROS 2 paketidir. Taksi, yolcuları doğru konumlardan alıp hedeflerine bırakmayı, trafik kurallarına uymayı (kırmızı ışık) ve dinamik yol kapanmalarından kaçınmayı tamamen kendi kendine deneyimleyerek (deneme-yanılma yoluyla) öğrenir.
 
 Öğrenme süreci **RViz2** üzerinden gerçek zamanlı olarak, 3D şehir modeli, ağaçlar, binalar, trafik işaretleri ve canlı bir HUD (Heads-Up Display) ile görselleştirilmektedir. 
